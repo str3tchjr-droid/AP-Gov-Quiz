@@ -1,0 +1,1857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AP Gov • Unit 2c: Judicial Branch (25-MCQ Engine)</title>
+  <style>
+    /* ==========================================================================
+       DEEP DARK NAVY BLUE & VIBRANT ORANGE DESIGN SYSTEM
+       100% Self-Contained — Zero External Fonts, CDNs, or Network Requests
+       ========================================================================== */
+    :root {
+      --bg-navy-deep: #0b132b;
+      --bg-navy-mid: #111c3a;
+      --bg-card: #162447;
+      --bg-card-elevated: #1d2d50;
+      --bg-excerpt: #0f1b38;
+      --border-navy: #283d6e;
+      --border-navy-bright: #37528f;
+      --orange-primary: #f97316;
+      --orange-light: #fb923c;
+      --orange-soft: rgba(249, 115, 22, 0.14);
+      --orange-border: rgba(249, 115, 22, 0.42);
+      --text-primary: #f1f5f9;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --emerald: #10b981;
+      --emerald-bg: rgba(16, 185, 129, 0.14);
+      --emerald-border: rgba(16, 185, 129, 0.5);
+      --rose: #f43f5e;
+      --rose-bg: rgba(244, 63, 94, 0.14);
+      --rose-border: rgba(244, 63, 94, 0.5);
+      --shadow-card: 0 14px 36px rgba(4, 9, 24, 0.55);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --font-serif: "Georgia", "Cambria", "Times New Roman", Times, serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at top center, #132145 0%, var(--bg-navy-deep) 65%);
+      min-height: 100vh;
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ==========================================================================
+       TOP / HEADER BAR (DARK NAVY & ORANGE)
+       ========================================================================== */
+    .civic-header {
+      background: rgba(11, 19, 43, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--orange-primary);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: 0 6px 24px rgba(3, 7, 18, 0.6);
+    }
+
+    .header-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .brand-crest {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: linear-gradient(145deg, var(--orange-light), var(--orange-primary));
+      color: #0b132b;
+      font-family: var(--font-serif);
+      font-weight: 900;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 3px 12px rgba(249, 115, 22, 0.35);
+      flex-shrink: 0;
+      letter-spacing: 0.02em;
+    }
+
+    .brand-title {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin: 0;
+      color: var(--orange-light);
+      letter-spacing: 0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      margin: 0.1rem 0 0;
+    }
+
+    .header-tools {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    /* ==========================================================================
+       BUTTONS & FORM CONTROLS
+       ========================================================================== */
+    button, select {
+      font-family: inherit;
+      font-size: 0.84rem;
+      border-radius: var(--radius-sm);
+      transition: all 0.16s ease;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.5rem 0.9rem;
+      font-weight: 600;
+      border: 1px solid var(--border-navy);
+      background: var(--bg-card-elevated);
+      color: var(--text-primary);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .btn:hover:not(:disabled) {
+      background: #243863;
+      border-color: var(--orange-light);
+      color: #ffffff;
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .btn-header {
+      background: var(--bg-card);
+      border: 1px solid var(--border-navy);
+      color: var(--text-primary);
+      padding: 0.46rem 0.85rem;
+      font-size: 0.81rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-header:hover {
+      background: var(--bg-card-elevated);
+      border-color: var(--orange-primary);
+      color: var(--orange-light);
+    }
+
+    .btn-header.active-orange {
+      background: var(--orange-primary);
+      color: #0b132b;
+      border-color: var(--orange-primary);
+      font-weight: 800;
+    }
+
+    .btn-orange {
+      background: linear-gradient(135deg, var(--orange-light), var(--orange-primary));
+      color: #0b132b;
+      border: 1px solid var(--orange-primary);
+      font-weight: 700;
+    }
+
+    .btn-orange:hover:not(:disabled) {
+      background: linear-gradient(135deg, #fdba74, var(--orange-light));
+      box-shadow: 0 4px 14px rgba(249, 115, 22, 0.35);
+    }
+
+    .btn-sm {
+      padding: 0.42rem 0.76rem;
+      font-size: 0.8rem;
+    }
+
+    select {
+      background: var(--bg-card-elevated);
+      color: var(--text-primary);
+      border: 1px solid var(--border-navy);
+      cursor: pointer;
+    }
+
+    select:hover, select:focus {
+      border-color: var(--orange-primary);
+      outline: none;
+    }
+
+    /* ==========================================================================
+       MAIN CONTAINER & NAVIGATION / TELEMETRY DECK
+       ========================================================================== */
+    .container {
+      max-width: 940px;
+      margin: 1.4rem auto 3.5rem;
+      padding: 0 1.25rem;
+    }
+
+    /* Toast Notification Banner */
+    .toast-banner {
+      display: none;
+      background: var(--bg-card-elevated);
+      color: var(--text-primary);
+      border: 1px solid var(--orange-border);
+      border-left: 4px solid var(--orange-primary);
+      padding: 0.72rem 1rem;
+      border-radius: var(--radius-sm);
+      margin-bottom: 1rem;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.85rem;
+      box-shadow: 0 6px 18px rgba(4, 9, 24, 0.4);
+    }
+
+    .toast-banner.visible {
+      display: flex;
+    }
+
+    /* Control Deck */
+    .control-deck {
+      background: var(--bg-card);
+      border: 1px solid var(--border-navy);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.25rem;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .deck-row-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .badge-cluster {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.48rem;
+    }
+
+    .q-num-badge {
+      background: var(--bg-navy-deep);
+      color: var(--orange-light);
+      border: 1px solid var(--orange-border);
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 0.3rem 0.68rem;
+      border-radius: 6px;
+    }
+
+    .diff-badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.28rem 0.62rem;
+      border-radius: 6px;
+    }
+
+    .diff-foundation {
+      background: rgba(56, 189, 248, 0.14);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+
+    .diff-application {
+      background: var(--orange-soft);
+      color: var(--orange-light);
+      border: 1px solid var(--orange-border);
+    }
+
+    .diff-synthesis {
+      background: rgba(192, 132, 252, 0.15);
+      color: #d8b4fe;
+      border: 1px solid rgba(192, 132, 252, 0.38);
+    }
+
+    .topic-tag {
+      background: var(--bg-card-elevated);
+      color: var(--text-secondary);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.28rem 0.65rem;
+      border-radius: 6px;
+      border: 1px solid var(--border-navy);
+    }
+
+    .nav-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .q-select {
+      max-width: 265px;
+      padding: 0.44rem 0.65rem;
+      font-weight: 600;
+    }
+
+    /* Scoreboard & Progress Bar */
+    .scoreboard-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      padding-top: 0.8rem;
+      border-top: 1px solid var(--border-navy);
+      font-size: 0.83rem;
+    }
+
+    .stats-cluster {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .stat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.32rem;
+    }
+
+    .stat-highlight {
+      color: var(--orange-light);
+      font-weight: 700;
+    }
+
+    .progress-bar-wrap {
+      flex: 1;
+      min-width: 140px;
+      height: 8px;
+      background: var(--bg-navy-deep);
+      border: 1px solid var(--border-navy);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--orange-primary), var(--orange-light));
+      transition: width 0.25s ease;
+    }
+
+    /* ==========================================================================
+       SINGLE QUESTION WORKSPACE CARD
+       ========================================================================== */
+    .question-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-navy);
+      border-radius: var(--radius-lg);
+      padding: 1.8rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .guide-ref-line {
+      font-size: 0.77rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--orange-light);
+      margin-bottom: 0.6rem;
+    }
+
+    /* Primary Source & Study Hint Drawers */
+    .aid-toggles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1.05rem;
+    }
+
+    .aid-box {
+      display: none;
+      background: var(--bg-excerpt);
+      border: 1px solid var(--border-navy);
+      border-left: 4px solid var(--orange-primary);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      padding: 1rem 1.2rem;
+      margin-bottom: 1.15rem;
+      font-size: 0.93rem;
+      color: var(--text-primary);
+    }
+
+    .aid-box.open {
+      display: block;
+    }
+
+    .aid-box-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--orange-light);
+      margin-bottom: 0.38rem;
+    }
+
+    .aid-box blockquote {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-style: italic;
+      line-height: 1.62;
+      color: var(--text-primary);
+    }
+
+    .question-stem {
+      font-family: var(--font-serif);
+      font-size: 1.22rem;
+      line-height: 1.56;
+      color: var(--text-primary);
+      margin: 0 0 1.4rem;
+      font-weight: 400;
+    }
+
+    /* 4-Choice MCQ Options */
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.9rem;
+      padding: 0.95rem 1.15rem;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--border-navy);
+      background: var(--bg-card-elevated);
+      color: var(--text-primary);
+      cursor: pointer;
+      font-size: 0.96rem;
+      line-height: 1.52;
+      transition: all 0.16s ease;
+    }
+
+    .option-btn:hover:not(:disabled) {
+      background: #233763;
+      border-color: var(--orange-primary);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(4, 9, 24, 0.35);
+    }
+
+    .option-btn:disabled {
+      cursor: default;
+    }
+
+    .option-letter {
+      width: 31px;
+      height: 31px;
+      border-radius: 8px;
+      background: var(--bg-navy-deep);
+      color: var(--orange-light);
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 0.88rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border: 1px solid var(--border-navy-bright);
+    }
+
+    /* Evaluated Option States */
+    .option-btn.opt-correct {
+      background: var(--emerald-bg);
+      border-color: var(--emerald);
+      color: #ecfdf5;
+    }
+
+    .option-btn.opt-correct .option-letter {
+      background: var(--emerald);
+      color: #06281e;
+      border-color: var(--emerald);
+    }
+
+    .option-btn.opt-wrong {
+      background: var(--rose-bg);
+      border-color: var(--rose);
+      color: #ffe4e6;
+    }
+
+    .option-btn.opt-wrong .option-letter {
+      background: var(--rose);
+      color: #ffffff;
+      border-color: var(--rose);
+    }
+
+    .option-btn.opt-dimmed {
+      opacity: 0.62;
+    }
+
+    .kbd-hint-bar {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    kbd {
+      background: var(--bg-navy-deep);
+      border: 1px solid var(--border-navy-bright);
+      border-radius: 4px;
+      padding: 0.1rem 0.38rem;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--orange-light);
+    }
+
+    /* ==========================================================================
+       AP RATIONALE & DISTRACTOR BREAKDOWN PANEL
+       ========================================================================== */
+    .rationale-panel {
+      display: none;
+      margin-top: 1.7rem;
+      padding-top: 1.5rem;
+      border-top: 1.5px solid var(--border-navy);
+      animation: slideUp 0.22s ease;
+    }
+
+    .rationale-panel.visible {
+      display: block;
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .verdict-banner {
+      padding: 0.95rem 1.15rem;
+      border-radius: var(--radius-md);
+      margin-bottom: 1.15rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .verdict-banner.correct {
+      background: var(--emerald-bg);
+      border: 1px solid var(--emerald-border);
+      color: #6ee7b7;
+    }
+
+    .verdict-banner.incorrect {
+      background: var(--rose-bg);
+      border: 1px solid var(--rose-border);
+      color: #fda4af;
+    }
+
+    .verdict-title {
+      font-weight: 700;
+      font-size: 1.02rem;
+      margin: 0;
+    }
+
+    .verdict-sub {
+      font-size: 0.85rem;
+      margin: 0.15rem 0 0;
+      color: var(--text-primary);
+    }
+
+    .correct-analysis-box {
+      background: var(--bg-excerpt);
+      border: 1px solid var(--border-navy);
+      border-left: 4px solid var(--emerald);
+      border-radius: var(--radius-sm);
+      padding: 1rem 1.15rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .correct-analysis-box h4 {
+      margin: 0 0 0.4rem;
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #34d399;
+    }
+
+    .correct-analysis-box p {
+      margin: 0;
+      font-size: 0.93rem;
+      color: var(--text-primary);
+    }
+
+    .distractor-section h4 {
+      margin: 0 0 0.65rem;
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--orange-light);
+    }
+
+    .distractor-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.58rem;
+    }
+
+    .distractor-item {
+      background: var(--bg-excerpt);
+      border: 1px solid var(--border-navy);
+      border-radius: var(--radius-sm);
+      padding: 0.75rem 0.95rem;
+      font-size: 0.89rem;
+      color: var(--text-secondary);
+    }
+
+    .distractor-item strong {
+      color: #fb7185;
+      font-family: var(--font-mono);
+    }
+
+    @media (max-width: 640px) {
+      .question-card {
+        padding: 1.25rem;
+      }
+      .question-stem {
+        font-size: 1.08rem;
+      }
+      .q-select {
+        max-width: 100%;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP / HEADER BAR -->
+  <header class="civic-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-crest">SCOTUS</div>
+        <div>
+          <h1 class="brand-title">AP Gov &bull; Unit 2c: Judicial Branch</h1>
+          <p class="brand-sub">25-Question AP Study &amp; Assessment Engine</p>
+        </div>
+      </div>
+
+      <div class="header-tools">
+        <button type="button" class="btn-header" id="timerBtn" title="Toggle 25-minute AP Exam pacing timer">
+          ⏱ 25:00 AP Timer
+        </button>
+        <button type="button" class="btn-header" id="retryMissedBtn" title="Drill only questions you missed">
+          🎯 Retry Missed (<span id="missedCountBadge">0</span>)
+        </button>
+        <button type="button" class="btn-header" id="resetAllBtn" title="Clear all answers and start fresh">
+          ↺ Reset Progress
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN SINGLE-QUESTION WORKSPACE -->
+  <main class="container">
+    <!-- Toast Status Notification -->
+    <div class="toast-banner" id="toastBanner" role="status">
+      <span id="toastText"></span>
+      <button type="button" class="btn btn-sm" id="toastCloseBtn">Dismiss</button>
+    </div>
+
+    <!-- Navigation & Live Scoreboard Deck -->
+    <section class="control-deck" aria-label="Question Navigation and Scoreboard">
+      <div class="deck-row-top">
+        <div class="badge-cluster">
+          <span class="q-num-badge" id="qCounterBadge">Question 1 of 25</span>
+          <span class="diff-badge diff-foundation" id="diffBadge">Foundation</span>
+          <span class="topic-tag" id="topicBadge">SG #5: Article III</span>
+        </div>
+
+        <div class="nav-buttons">
+          <button type="button" class="btn btn-sm" id="prevBtn">← Prev</button>
+          <button type="button" class="btn btn-orange btn-sm" id="nextBtn">Next Question →</button>
+          <button type="button" class="btn btn-sm" id="randomBtn" title="Jump to a random question">🎲 Shuffle</button>
+          <select id="questionDropdown" class="q-select" aria-label="Select a question"></select>
+        </div>
+      </div>
+
+      <div class="scoreboard-row">
+        <div class="stats-cluster">
+          <span class="stat-pill" id="completedStat">Answered: <span class="stat-highlight">0 / 25</span></span>
+          <span class="stat-pill" id="scoreStat">Score: <span class="stat-highlight">0%</span></span>
+          <span class="stat-pill" id="streakStat">Streak: <span class="stat-highlight">0</span></span>
+          <select id="difficultyFilter" style="padding:0.28rem 0.55rem; font-size:0.79rem; font-weight:600;" aria-label="Filter by difficulty">
+            <option value="ALL">All Difficulties (25)</option>
+            <option value="Foundation">Foundation (Q1–9)</option>
+            <option value="Application">Application (Q10–18)</option>
+            <option value="AP Synthesis">AP Synthesis (Q19–25)</option>
+          </select>
+        </div>
+
+        <div class="progress-bar-wrap" title="Completion progress">
+          <div class="progress-bar-fill" id="progressBarFill"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTIVE SINGLE QUESTION CARD -->
+    <article class="question-card">
+      <div class="guide-ref-line" id="studyGuideRef">Study Guide #5 — What does Article III of the Constitution do?</div>
+
+      <!-- Toggleable Constitutional Excerpt & Study Hint -->
+      <div class="aid-toggles">
+        <button type="button" class="btn btn-sm" id="toggleExcerptBtn">
+          📜 Show Constitutional / Case Law Excerpt
+        </button>
+        <button type="button" class="btn btn-sm" id="toggleHintBtn">
+          💡 Show Study Hint
+        </button>
+      </div>
+
+      <div class="aid-box" id="excerptBox">
+        <div class="aid-box-label" id="excerptSourceLabel">Primary Source / Case Excerpt</div>
+        <blockquote id="excerptText"></blockquote>
+      </div>
+
+      <div class="aid-box" id="hintBox">
+        <div class="aid-box-label">AP Concept Hint</div>
+        <div id="hintText"></div>
+      </div>
+
+      <!-- Question Stem -->
+      <h2 class="question-stem" id="questionStem">Loading question...</h2>
+
+      <!-- 4 Answer Choices (A - D) -->
+      <div class="options-list" id="optionsList" role="radiogroup" aria-label="Answer choices"></div>
+
+      <div class="kbd-hint-bar">
+        <span>Shortcuts: <kbd>A</kbd>–<kbd>D</kbd> or <kbd>1</kbd>–<kbd>4</kbd> to answer &bull; <kbd>Enter</kbd> for next &bull; <kbd>←</kbd>/<kbd>→</kbd> to navigate.</span>
+        <button type="button" class="btn btn-sm" id="resetQuestionBtn" style="display:none;">↺ Re-attempt Question</button>
+      </div>
+
+      <!-- AP RATIONALE & DISTRACTOR EXPLANATION PANEL -->
+      <section class="rationale-panel" id="rationalePanel" aria-live="polite">
+        <div class="verdict-banner correct" id="verdictBanner">
+          <div>
+            <p class="verdict-title" id="verdictTitle">Correct!</p>
+            <p class="verdict-sub" id="verdictSub">You accurately applied the Unit 2c constitutional principle.</p>
+          </div>
+          <button type="button" class="btn btn-orange btn-sm" id="nextAfterGradeBtn">Next Question →</button>
+        </div>
+
+        <div class="correct-analysis-box">
+          <h4>Why the Correct Answer Is Right (Unit 2c Study Guide)</h4>
+          <p id="correctRationaleText"></p>
+        </div>
+
+        <div class="distractor-section">
+          <h4>Why the Other Three Choices Are Incorrect</h4>
+          <div class="distractor-list" id="distractorList"></div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <script>
+    /* ==========================================================================
+       25 AP GOVERNMENT MCQs COVERING ALL 21 ITEMS OF UNIT 2c STUDY GUIDE
+       - Q1–Q9: Foundation
+       - Q10–Q18: Application
+       - Q19–Q25: AP Synthesis
+       ========================================================================== */
+    const AP_GOV_UNIT2C_QUESTIONS = [
+      // ===================== FOUNDATION (Q1 - Q9) =====================
+      {
+        id: 1,
+        difficulty: "Foundation",
+        topic: "SG #5: Article III of the Constitution",
+        guideRef: "Study Guide #5 — What does Article III of the Constitution do?",
+        excerptSource: "U.S. Constitution, Article III, Section 1",
+        excerpt: "\"The judicial Power of the United States, shall be vested in one supreme Court, and in such inferior Courts as the Congress may from time to time ordain and establish. The Judges, both of the supreme and inferior Courts, shall hold their Offices during good Behaviour, and shall, at stated Times, receive for their Services, a Compensation, which shall not be diminished during their Continuance in Office.\"",
+        hint: "Look closely at what Article III creates directly versus what it authorizes Congress to establish, plus how it protects judicial independence.",
+        stem: "Based on Article III, Section 1 of the U.S. Constitution, which statement accurately describes the constitutional structure of the federal judiciary?",
+        options: [
+          "Article III directly creates the Supreme Court while empowering Congress to establish lower federal courts and shielding judges with life tenure and salary protection.",
+          "Article III establishes a three-tier federal court system in detail and limits Supreme Court justices to renewable twelve-year terms.",
+          "Article III grants the president unilateral authority to create federal district courts and reduce judicial salaries during economic downturns.",
+          "Article III merges state supreme courts and federal courts of appeals into a single unified national judiciary."
+        ],
+        correctIndex: 0,
+        rationale: "Article III explicitly establishes only 'one supreme Court' and delegates to Congress the power to 'ordain and establish' inferior courts (which Congress first exercised in the Judiciary Act of 1789). To insulate judges from political pressure, Article III guarantees life tenure ('during good Behaviour') and prohibits Congress or the president from cutting judges' pay.",
+        distractors: [
+          "Article III does NOT create the three-tier system (District, Appeals, Supreme) itself—Congress created the lower tiers by statute—and federal judges serve for life during good behavior, not 12-year terms.",
+          "Creating inferior federal courts is an enumerated congressional power, not a presidential power, and the Compensation Clause expressly forbids diminishing judicial salaries.",
+          "The United States operates a dual court system in which state courts and federal courts remain constitutionally distinct."
+        ]
+      },
+      {
+        id: 2,
+        difficulty: "Foundation",
+        topic: "SG #7: Dual Court System",
+        guideRef: "Study Guide #7 — What is the dual court system?",
+        excerptSource: "Federalism & Judicial Architecture Overview",
+        excerpt: "\"In the United States, a person who commits a bank robbery in violation of both state criminal statutes and federal banking laws may face separate prosecutions in two parallel judicial hierarchies without violating the Fifth Amendment's Double Jeopardy Clause.\"",
+        hint: "Think about how federalism divides sovereignty between the national government and the 50 state governments.",
+        stem: "Which of the following best defines the 'dual court system' in the United States?",
+        options: [
+          "A judicial arrangement in which every federal case must be heard simultaneously by a district judge and a magistrate judge.",
+          "The coexistence of two separate, parallel court systems—one federal and one in each of the 50 states—each with its own trial and appellate tiers.",
+          "A procedural rule dividing Supreme Court cases equally between civil disputes and criminal prosecutions each term.",
+          "The requirement that constitutional amendments be approved by both state trial courts and the U.S. Court of Appeals."
+        ],
+        correctIndex: 1,
+        rationale: "Rooted in constitutional federalism, the U.S. dual court system consists of a national federal judiciary (handling federal laws, treaties, and constitutional questions) operating alongside 50 separate state court systems (handling state criminal and civil laws), with each system structured into trial, intermediate appellate, and supreme courts.",
+        distractors: [
+          "Federal district cases are normally presided over by a single district judge, not two simultaneous judges.",
+          "The dual court system refers to federal vs. state jurisdictional hierarchies, not a 50/50 split between civil and criminal dockets.",
+          "Courts do not ratify constitutional amendments; Article V assigns ratification to state legislatures or state ratifying conventions."
+        ]
+      },
+      {
+        id: 3,
+        difficulty: "Foundation",
+        topic: "SG #10: Original Jurisdiction",
+        guideRef: "Study Guide #10 — Original Jurisdiction",
+        excerptSource: "Federal Judicial Procedure Manual",
+        excerpt: "\"Unlike reviewing chambers that examine written briefs and trial transcripts for legal errors, a court exercising original jurisdiction convenes witness testimony, evaluates physical exhibits, and renders the initial determination of fact and law.\"",
+        hint: "Distinguish between the court that hears a case 'first' versus a court that 'reviews' an earlier ruling.",
+        stem: "What does it mean for a court to possess 'original jurisdiction' over a case?",
+        options: [
+          "The court has the authority to hear and decide the case for the first time, acting as the initial finder of fact.",
+          "The court may only review procedural errors after an intermediate appellate court has issued a ruling.",
+          "The court has exclusive power to rewrite unconstitutional statutes passed by Congress.",
+          "The court's decision cannot be appealed under any circumstances to a higher tribunal."
+        ],
+        correctIndex: 0,
+        rationale: "Original jurisdiction is the legal authority of a court to hear a case first—before any other court—by taking evidence, hearing witnesses, and determining the facts of the dispute. Federal district courts hold original jurisdiction over almost all federal cases, while the Supreme Court holds original jurisdiction only in narrow Article III categories.",
+        distractors: [
+          "Reviewing lower court records for errors of law is the definition of appellate jurisdiction, not original jurisdiction.",
+          "Courts can strike down or refuse to enforce unconstitutional laws via judicial review, but they do not rewrite legislation.",
+          "Rulings from trial courts with original jurisdiction (such as U.S. District Courts) are routinely appealed to U.S. Courts of Appeals."
+        ]
+      },
+      {
+        id: 4,
+        difficulty: "Foundation",
+        topic: "SG #11: SCOTUS Original Jurisdiction",
+        guideRef: "Study Guide #11 — When does the SCOTUS have Original Jurisdiction?",
+        excerptSource: "U.S. Constitution, Article III, Section 2, Clause 2",
+        excerpt: "\"In all Cases affecting Ambassadors, other public Ministers and Consuls, and those in which a State shall be Party, the supreme Court shall have original Jurisdiction. In all the other Cases before mentioned, the supreme Court shall have appellate Jurisdiction...\"",
+        hint: "Check the two specific categories listed in Article III, Section 2 where SCOTUS acts as the trial court of first instance.",
+        stem: "According to Article III, Section 2 of the Constitution, in which of the following disputes does the U.S. Supreme Court hold original jurisdiction?",
+        options: [
+          "A criminal appeal by a defendant convicted of violating a federal firearms statute",
+          "A boundary and water-rights lawsuit filed by the State of Arizona against the State of California",
+          "A class-action lawsuit brought by private citizens against a multinational technology corporation",
+          "A challenge to a city zoning ordinance decided by a state supreme court"
+        ],
+        correctIndex: 1,
+        rationale: "Article III grants the Supreme Court original jurisdiction in only two categories: (1) cases affecting ambassadors, other public ministers, and consuls, and (2) cases in which a State is a party (most notably disputes between two or more states, such as interstate water or border suits).",
+        distractors: [
+          "Federal criminal appeals begin in U.S. District Courts (original jurisdiction) and reach SCOTUS only via appellate jurisdiction.",
+          "Disputes between private citizens and corporations enter federal court via diversity or federal-question jurisdiction in a U.S. District Court, not SCOTUS original jurisdiction.",
+          "Reviewing a state supreme court's constitutional ruling falls under SCOTUS's appellate jurisdiction."
+        ]
+      },
+      {
+        id: 5,
+        difficulty: "Foundation",
+        topic: "SG #6: Stare Decisis",
+        guideRef: "Study Guide #6 — Stare Decisis",
+        excerptSource: "Black's Law Dictionary & Common Law Tradition",
+        excerpt: "\"Stare decisis et non quieta movere—to stand by things decided and not disturb settled points. When a court has once laid down a principle of law as applicable to a certain state of facts, it will adhere to that principle in all future cases where facts are substantially the same.\"",
+        hint: "Translate the Latin phrase literally: 'let the decision stand.'",
+        stem: "Which statement best explains the judicial doctrine of stare decisis?",
+        options: [
+          "The principle that courts should defer to prior judicial rulings and established precedent when deciding similar cases.",
+          "The requirement that four Supreme Court justices vote in favor before granting a writ of certiorari.",
+          "The power of the Senate Judiciary Committee to block presidential nominees through blue-slip vetoes.",
+          "The doctrine allowing federal courts to dismiss cases that involve nonjusticiable political questions."
+        ],
+        correctIndex: 0,
+        rationale: "Stare decisis (Latin for 'let the decision stand') obligates judges to follow established legal precedents set by earlier rulings in similar cases, ensuring legal predictability, consistency, and institutional legitimacy.",
+        distractors: [
+          "Requiring four justices to accept an appeal is the Rule of Four, not stare decisis.",
+          "Senate confirmation norms like blue slips are legislative checks, not a common-law judicial doctrine.",
+          "Declining political questions relates to justiciability and judicial restraint, whereas stare decisis specifically governs adherence to precedent."
+        ]
+      },
+      {
+        id: 6,
+        difficulty: "Foundation",
+        topic: "SG #19: Precedent & Its Importance",
+        guideRef: "Study Guide #19 — What is Precedent and why is it important?",
+        excerptSource: "Justice Benjamin Cardozo, The Nature of the Judicial Process (1921)",
+        excerpt: "\"Adherence to precedent must then be the rule rather than the exception if litigants are to have faith in the even-handed administration of justice in the courts. Labor would be increased to the breaking point if every past decision could be reopened in every case.\"",
+        hint: "Consider why legal systems rely on past rulings rather than reinventing the law from scratch in every dispute.",
+        stem: "What is legal precedent, and why is it essential to the American judicial system?",
+        options: [
+          "It is an executive order instructing federal judges how to interpret statutes, ensuring presidential policy unity.",
+          "It is a prior judicial decision that serves as an authoritative guide for future analogous cases, promoting fairness, stability, and predictability.",
+          "It is a constitutional amendment that overrides unpopular Supreme Court rulings, guaranteeing democratic majority rule.",
+          "It is a formal petition filed by state attorneys general requesting an immediate advisory opinion from the Chief Justice."
+        ],
+        correctIndex: 1,
+        rationale: "A precedent is a legal principle or rule established in a previous court case that is binding on lower courts (vertical stare decisis) and persuasive or presumptive for the same court (horizontal stare decisis). It prevents arbitrary rulings and lets citizens and lawmakers know what the law requires.",
+        distractors: [
+          "Presidents cannot issue executive orders dictating how independent Article III judges interpret the law.",
+          "Precedent is created by judicial decisions, not by Article V constitutional amendments.",
+          "Federal courts do not issue hypothetical advisory opinions; Article III restricts them to actual 'Cases' and 'Controversies.'"
+        ]
+      },
+      {
+        id: 7,
+        difficulty: "Foundation",
+        topic: "SG #3: Amicus Curiae Briefs",
+        guideRef: "Study Guide #3 — Amicus Curiae Briefs",
+        excerptSource: "Rules of the Supreme Court of the United States, Rule 37",
+        excerpt: "\"An amicus curiae brief that brings to the attention of the Court relevant matter not already brought to its attention by the parties may be of considerable help to the Court.\"",
+        hint: "'Amicus curiae' literally translates from Latin as 'friend of the court.' Who files these briefs and why?",
+        stem: "How do interest groups and third parties primarily use amicus curiae briefs in Supreme Court litigation?",
+        options: [
+          "To formally appeal a lower court verdict on behalf of a defendant who cannot afford legal counsel",
+          "To submit specialized legal arguments, policy data, and broader societal perspectives to influence the justices' ruling without being a direct party to the case",
+          "To cross-examine witnesses during Supreme Court oral arguments",
+          "To compel the Supreme Court to grant certiorari whenever more than ten organizations sign the brief"
+        ],
+        correctIndex: 1,
+        rationale: "Because interest groups cannot directly lobby federal judges in private, they file amicus curiae ('friend of the court') briefs—with party consent or Court permission—to present constitutional arguments, empirical research, and potential policy consequences aimed at persuading the justices.",
+        distractors: [
+          "Representing an indigent criminal defendant is the role of a public defender or appointed counsel, whereas an amicus is a non-party third party.",
+          "The Supreme Court is an appellate body that hears oral arguments from attorneys, not witness cross-examinations.",
+          "Amicus briefs are persuasive only; they never legally compel the Court to grant certiorari."
+        ]
+      },
+      {
+        id: 8,
+        difficulty: "Foundation",
+        topic: "SG #16: Concurring Opinion",
+        guideRef: "Study Guide #16 — Concurring opinion?",
+        excerptSource: "Supreme Court Opinion Writing & Decision Protocol",
+        excerpt: "\"Justice X joins the judgment reversing the Court of Appeals, agreeing that the search violated the Fourth Amendment, but writes separately to argue that the ruling should rest on property trespass rather than a reasonable expectation of privacy.\"",
+        hint: "Focus on a justice who agrees with WHO wins the case (the outcome), but disagrees with WHY (the legal reasoning).",
+        stem: "In the scenario described in the excerpt, which type of Supreme Court opinion is Justice X writing?",
+        options: [
+          "A dissenting opinion",
+          "A per curiam opinion",
+          "A concurring opinion",
+          "A majority opinion"
+        ],
+        correctIndex: 2,
+        rationale: "A concurring opinion is written by a justice who agrees with the majority's bottom-line outcome (judgment) in the case, but writes separately to offer alternative legal reasoning, emphasize a specific constitutional point, or limit the scope of the holding.",
+        distractors: [
+          "A dissenting opinion disagrees with the majority's outcome/judgment altogether.",
+          "A per curiam opinion is an unsigned, collective opinion issued on behalf of the Court as a whole.",
+          "The majority opinion represents the official binding reasoning signed by at least five justices."
+        ]
+      },
+      {
+        id: 9,
+        difficulty: "Foundation",
+        topic: "SG #15 & #17: Majority vs. Dissenting Opinions",
+        guideRef: "Study Guide #15 & #17 — Majority opinion vs. Dissenting opinion",
+        excerptSource: "Chief Justice Charles Evans Hughes on Supreme Court Dissents",
+        excerpt: "\"A dissent in a court of last resort is an appeal to the brooding spirit of the law, to the intelligence of a future day, when a later decision may possibly correct the error into which the dissenting judge believes the court to have been betrayed.\"",
+        hint: "Compare which opinion creates binding precedent today versus which opinion seeks to persuade future courts.",
+        stem: "Which statement accurately contrasts a Supreme Court majority opinion with a dissenting opinion?",
+        options: [
+          "A majority opinion establishes binding national precedent, whereas a dissenting opinion carries no immediate legal force but may influence future Supreme Court rulings.",
+          "A dissenting opinion automatically triggers a mandatory rehearing before the U.S. Senate Judiciary Committee.",
+          "A majority opinion requires unanimous agreement among all nine justices, whereas a dissenting opinion requires at least four signatures.",
+          "A dissenting opinion invalidates the majority's ruling in the states represented by the dissenting justices."
+        ],
+        correctIndex: 0,
+        rationale: "A majority opinion (supported by at least 5 of 9 justices) is the official 'Opinion of the Court' that sets binding precedent across the country. A dissenting opinion explains why one or more justices disagree with the outcome; while non-binding today, dissents (like Justice Harlan's in Plessy v. Ferguson) often lay the groundwork for overturning precedent decades later.",
+        distractors: [
+          "The Senate has no authority to rehear or overturn Supreme Court decisions by committee vote.",
+          "A majority opinion requires a simple majority of participating justices (typically 5 of 9), not unanimity.",
+          "Supreme Court majority rulings apply uniformly nationwide; dissenting justices cannot exempt their circuits."
+        ]
+      },
+
+      // ===================== APPLICATION (Q10 - Q18) =====================
+      {
+        id: 10,
+        difficulty: "Application",
+        topic: "SG #14: Establishing Standing",
+        guideRef: "Study Guide #14 — What does it mean to establish standing?",
+        excerptSource: "Lujan v. Defenders of Wildlife (1992)",
+        excerpt: "\"First, the plaintiff must have suffered an 'injury in fact'—an invasion of a legally protected interest which is (a) concrete and particularized and (b) actual or imminent, not conjectural or hypothetical. Second, there must be a causal connection between the injury and the conduct complained of. Third, it must be likely that the injury will be redressed by a favorable decision.\"",
+        hint: "Remember the three constitutional requirements for standing: (1) direct personal injury-in-fact, (2) causation, and (3) redressability.",
+        stem: "A taxpayer living in Ohio files a federal lawsuit challenging a Department of Defense grant awarded to a naval shipyard in Virginia, arguing solely that she dislikes how her federal tax dollars are spent. Why will a federal district court most likely dismiss her lawsuit?",
+        options: [
+          "She lacks legal standing because generalized ideological or taxpayer dissatisfaction does not constitute a concrete, personal injury-in-fact.",
+          "The Supreme Court holds exclusive original jurisdiction over all lawsuits involving federal cabinet departments.",
+          "Federal courts are prohibited by the Tenth Amendment from hearing lawsuits filed by individual citizens.",
+          "The case violates the Rule of Four because fewer than four district judges reviewed her complaint."
+        ],
+        correctIndex: 0,
+        rationale: "To establish Article III standing, a plaintiff must show a direct, concrete, and particularized personal injury traceable to the defendant that a court ruling can remedy. Simply being a taxpayer who objects to government spending is a 'generalized grievance' insufficient for standing.",
+        distractors: [
+          "Lawsuits against federal agencies begin in U.S. District Courts, not under SCOTUS's narrow Article III original jurisdiction.",
+          "Individual citizens routinely sue in federal court when they suffer a concrete injury.",
+          "The Rule of Four applies only to Supreme Court certiorari votes, not district court filings."
+        ]
+      },
+      {
+        id: 11,
+        difficulty: "Application",
+        topic: "SG #9: When SCOTUS Will Hear a Case",
+        guideRef: "Study Guide #9 — The Federal SCOTUS will only hear a case if it...",
+        excerptSource: "Article III Justiciability & Supreme Court Rule 10",
+        excerpt: "\"Review on a writ of certiorari is not a matter of right, but of judicial discretion. A petition for a writ of certiorari will be granted only for compelling reasons, such as when a United States court of appeals has entered a decision in conflict with the decision of another United States court of appeals on the same important matter...\"",
+        hint: "Identify all the threshold conditions SCOTUS requires: a real controversy (not moot/hypothetical), a substantial federal/constitutional question, exhausted lower appeals, and 4 votes.",
+        stem: "Which of the following cases is the U.S. Supreme Court most likely to accept for full review?",
+        options: [
+          "A request from the President asking the Court to evaluate the constitutionality of a bill still being debated in the House of Representatives",
+          "A dispute between two neighboring homeowners in Texas over a state property-line statute involving no federal law or constitutional issue",
+          "An appeal involving a major First Amendment question on which two federal Courts of Appeals have issued conflicting rulings, where at least four justices vote to grant certiorari",
+          "A lawsuit filed by a college student challenging a university housing rule that was permanently repealed two years before the appeal reached the Court"
+        ],
+        correctIndex: 2,
+        rationale: "SCOTUS will only hear a case if it presents a live, non-moot case or controversy involving a substantial federal or constitutional question (especially a 'circuit split' among federal appellate courts) and receives at least four affirmative votes on the writ of certiorari.",
+        distractors: [
+          "Issuing an opinion on a pending bill would be an unconstitutional advisory opinion, violating Article III's 'Cases or Controversies' requirement.",
+          "Pure state-law disputes without a federal question belong in state courts, not the U.S. Supreme Court.",
+          "Because the housing rule was already repealed, the dispute is moot—there is no longer an active controversy for the Court to resolve."
+        ]
+      },
+      {
+        id: 12,
+        difficulty: "Application",
+        topic: "SG #13: The Rule of Four",
+        guideRef: "Study Guide #13 — The Rule of Four",
+        excerptSource: "Supreme Court Certiorari Conference Procedure",
+        excerpt: "\"During the justices' private conference, the Chief Justice summarizes each petition on the 'discuss list.' Although five votes are needed to decide a case on the merits, Supreme Court custom requires fewer votes to place a case onto the oral argument docket.\"",
+        hint: "How many of the nine justices must agree to grant a writ of certiorari?",
+        stem: "During a private Supreme Court conference, Justices Sotomayor, Kagan, Jackson, and Gorsuch vote to grant a writ of certiorari in a Fourth Amendment digital-privacy case, while the remaining five justices vote to deny review. What happens next?",
+        options: [
+          "The petition is denied because a majority of five justices is required to grant certiorari.",
+          "The case is placed on the Supreme Court's docket for briefing and oral argument under the Rule of Four.",
+          "The case is automatically remanded to the state supreme court for a new jury trial.",
+          "The Chief Justice exercises a tie-breaking veto to remove the case from the docket."
+        ],
+        correctIndex: 1,
+        rationale: "Under the Supreme Court's longstanding informal norm known as the Rule of Four, if at least four of the nine justices vote to grant a writ of certiorari, the Court accepts the case for full review—even if the other five justices initially preferred not to hear it.",
+        distractors: [
+          "Five votes are required to win the case on the merits after argument, not to grant certiorari.",
+          "Granting certiorari brings the record up to the Supreme Court for review rather than remanding it immediately.",
+          "The Chief Justice has one equal vote in conference and possesses no veto over the Rule of Four."
+        ]
+      },
+      {
+        id: 13,
+        difficulty: "Application",
+        topic: "SG #1: Lower Court Appeals to SCOTUS",
+        guideRef: "Study Guide #1 — What is most likely to happen when a lower court appeals to the Supreme Court?",
+        excerptSource: "Supreme Court Annual Caseload Statistics",
+        excerpt: "\"Each term, roughly 7,000 to 8,000 petitions for a writ of certiorari are filed with the Supreme Court of the United States. Of these, the Court grants plenary review with oral arguments to approximately 60 to 70 cases.\"",
+        hint: "Consider the odds: out of ~7,500 appeals each year, SCOTUS hears fewer than 80. What happens to the other 99%?",
+        stem: "When a losing party in a U.S. Court of Appeals petitions the Supreme Court to review its case, what is statistically the most likely outcome?",
+        options: [
+          "The Supreme Court will grant certiorari, hold a new jury trial, and affirm the appellate ruling.",
+          "The Supreme Court will deny the writ of certiorari, leaving the lower court's ruling intact without setting new national precedent.",
+          "The Supreme Court will issue an immediate per curiam reversal within 48 hours.",
+          "The Supreme Court will transfer the appeal to the Senate Judiciary Committee for final arbitration."
+        ],
+        correctIndex: 1,
+        rationale: "Because the Supreme Court receives 7,000–8,000 cert petitions per year and hears fewer than 1% (about 60–70 cases), the overwhelming majority of appeals end with a denial of certiorari. Denying cert leaves the lower court's ruling in effect for those parties without endorsing its reasoning as nationwide precedent.",
+        distractors: [
+          "SCOTUS denies ~99% of cert petitions and never conducts jury trials.",
+          "Summary per curiam reversals are rare exceptions, not the standard outcome.",
+          "Legislative committees have no appellate jurisdiction over court cases."
+        ]
+      },
+      {
+        id: 14,
+        difficulty: "Application",
+        topic: "SG #20: Appeals Courts vs. Trial Courts",
+        guideRef: "Study Guide #20 — How are appeals courts different from trial/district courts?",
+        excerptSource: "Federal Judicial Center: Comparing Trial and Appellate Proceedings",
+        excerpt: "\"In a U.S. District Court, witnesses take the stand, cross-examination occurs, and a twelve-person jury weighs credibility. In a U.S. Court of Appeals, no witness box exists; three circuit judges question attorneys solely on whether the trial judge properly applied the law.\"",
+        hint: "Compare who determines the 'facts' (juries, witnesses, evidence) versus who reviews 'errors of law' (three-judge panels, briefs).",
+        stem: "Which of the following best describes a key structural difference between U.S. District (trial) Courts and U.S. Courts of Appeals?",
+        options: [
+          "District courts exercise original jurisdiction using witnesses and juries to determine facts, whereas appellate courts use multi-judge panels without juries to review errors of law and procedure.",
+          "District courts hear only civil cases, whereas appellate courts hear only criminal cases.",
+          "District court judges serve ten-year terms, whereas appellate judges hold lifetime appointments.",
+          "District courts rely exclusively on written briefs, whereas appellate courts call new witnesses to re-examine evidence."
+        ],
+        correctIndex: 0,
+        rationale: "Trial/district courts are courts of original jurisdiction where a single judge and (usually) a jury hear witness testimony, inspect evidence, and establish the factual record. Appellate courts have appellate jurisdiction: typically a three-judge panel reviews the trial record and attorneys' briefs—with no juries or new witnesses—to decide if legal or procedural errors occurred.",
+        distractors: [
+          "Both U.S. District Courts and U.S. Courts of Appeals hear both civil and criminal federal cases.",
+          "Both district and circuit judges are Article III judges holding lifetime appointments during good behavior.",
+          "This reverses the two courts—district courts call witnesses and weigh evidence, while appellate courts rely on written briefs and oral legal argument."
+        ]
+      },
+      {
+        id: 15,
+        difficulty: "Application",
+        topic: "SG #12: Judicial Restraint vs. Activism",
+        guideRef: "Study Guide #12 — Judicial Restraint vs Judicial Activism",
+        excerptSource: "Justice Felix Frankfurter, Dissenting in West Virginia State Board of Education v. Barnette (1943)",
+        excerpt: "\"As a member of this Court I am not justified in writing my private notions of policy into the Constitution, no matter how deeply I may cherish them or how mischievous I may deem their disregard... It can never be emphasized too much that one's own opinion about the wisdom or evil of a law should be excluded altogether when one is doing one's duty on the bench.\"",
+        hint: "Notice the emphasis on deferring to elected legislatures and keeping judges' personal policy views out of constitutional rulings.",
+        stem: "The excerpt above best exemplifies which judicial philosophy?",
+        options: [
+          "Judicial activism, because it encourages judges to strike down laws that conflict with evolving moral standards",
+          "Judicial restraint, because it argues that unelected judges should defer to democratically elected legislatures and established precedent unless a law clearly violates the Constitution",
+          "Loose constructionism, because it treats the Constitution as a flexible document expanding federal implied powers",
+          "Executive supremacy, because it allows the president to veto Supreme Court decisions"
+        ],
+        correctIndex: 1,
+        rationale: "Proponents of judicial restraint believe that because federal judges are unelected, they should defer to the policy choices of elected legislatures and uphold stare decisis, striking down statutes only when a constitutional violation is unmistakable. By contrast, judicial activism holds that courts should boldly use judicial review to protect minority rights or correct perceived injustices even when doing so overturns laws or precedent.",
+        distractors: [
+          "Judicial activism advocates proactive judicial intervention to invalidate unjust laws or expand rights, the opposite of Justice Frankfurter's warning.",
+          "Loose constructionism concerns broad textual interpretation of constitutional powers rather than institutional deference to legislatures.",
+          "The president has no constitutional veto over Supreme Court rulings."
+        ]
+      },
+      {
+        id: 16,
+        difficulty: "Application",
+        topic: "SG #12: Judicial Activism in Practice",
+        guideRef: "Study Guide #12 — Judicial Restraint vs Judicial Activism",
+        excerptSource: "Comparative Constitutional Decisions Analysis",
+        excerpt: "\"In landmark rulings such as Brown v. Board of Education (1954) and Obergefell v. Hodges (2015), the Supreme Court invalidated longstanding state laws and departed from prior precedent in order to vindicate broader constitutional guarantees of equal protection and liberty.\"",
+        hint: "When the Supreme Court overturns precedent and strikes down democratically enacted state laws to protect constitutional rights, which label do political scientists apply?",
+        stem: "Critics and scholars most frequently cite rulings like Brown v. Board of Education and Obergefell v. Hodges as examples of judicial activism because the Supreme Court:",
+        options: [
+          "Refused to hear the appeals on the grounds that civil rights are nonjusticiable political questions",
+          "Used judicial review to strike down state statutes and overturn established precedent to advance constitutional rights",
+          "Deferred entirely to state legislatures and upheld existing laws under strict stare decisis",
+          "Transferred jurisdiction over marriage and school desegregation to federal district juries"
+        ],
+        correctIndex: 1,
+        rationale: "Judicial activism occurs when judges willingly invalidate laws passed by elected legislatures or overturn established precedents (such as Brown overturning Plessy v. Ferguson) to enforce broad constitutional protections or address social injustices.",
+        distractors: [
+          "The Court did not dismiss these cases as political questions; it ruled directly on the Fourteenth Amendment merits.",
+          "Deferring to legislatures and upholding precedent describes judicial restraint, not activism.",
+          "The Supreme Court decided the constitutional questions itself rather than delegating them to juries."
+        ]
+      },
+      {
+        id: 17,
+        difficulty: "Application",
+        topic: "SG #21: Strict Constructionist View",
+        guideRef: "Study Guide #21 — Strict constructionist view",
+        excerptSource: "Constitutional Interpretation Debate",
+        excerpt: "\"A strict constructionist judge insists that if a specific right or federal regulatory authority is neither explicitly stated in the text of the Constitution nor clearly required to execute an enumerated power, federal courts and Congress may not invent it.\"",
+        hint: "Think about reading the Constitution narrowly, sticking closely to the literal text and original meaning.",
+        stem: "How would a judge holding a 'strict constructionist' view most likely evaluate a new federal law regulating local non-commercial activity under the Commerce Clause?",
+        options: [
+          "Uphold the law on the ground that the Constitution is a 'living document' that must evolve with modern economic needs",
+          "Strike down the law because the literal text and original meaning of 'interstate commerce' do not authorize federal regulation of purely local, non-commercial conduct",
+          "Uphold the law automatically out of deference to any bipartisan majority in Congress",
+          "Refer the law to the state governors for a national popular referendum"
+        ],
+        correctIndex: 1,
+        rationale: "Strict constructionism (closely linked to textualism and originalism) interprets the Constitution narrowly according to its literal wording and the Framers' original meaning, resisting broad readings of implied powers or unenumerated rights.",
+        distractors: [
+          "Treating the Constitution as an evolving 'living document' describes loose/broad constructionism, the direct opposite of strict constructionism.",
+          "Automatic deference to Congress reflects pure judicial restraint, whereas a strict constructionist will strike down a federal law that exceeds the literal text of enumerated powers.",
+          "There is no constitutional mechanism for state governors to call a national referendum on federal statutes."
+        ]
+      },
+      {
+        id: 18,
+        difficulty: "Application",
+        topic: "SG #18: Most Likely Outcome of a SCOTUS Case",
+        guideRef: "Study Guide #18 — What is the most likely outcome of a SCOTUS case?",
+        excerptSource: "SCOTUS Docket Selection & Merits Disposition",
+        excerpt: "\"Because the Supreme Court selects fewer than 1% of all petitions—focusing heavily on resolving circuit splits and correcting lower-court misinterpretations of federal law—approximately 65% to 75% of the cases it actually agrees to hear end in reversal or vacatur of the lower court's judgment.\"",
+        hint: "Pay attention to the distinction between all petitions filed (99% denied) vs. the small fraction of cases SCOTUS actually accepts to hear.",
+        stem: "While the Supreme Court denies roughly 99% of cert petitions, what is the most likely outcome among the select cases the Court actually agrees to hear on the merits?",
+        options: [
+          "The Supreme Court reverses or vacates the lower court's decision roughly two-thirds to three-quarters of the time.",
+          "The Supreme Court affirms the lower court's ruling 99% of the time without writing an opinion.",
+          "The Supreme Court ends in a 4–4 tie in the majority of cases it accepts.",
+          "The Supreme Court dismisses the case as moot after hearing oral arguments."
+        ],
+        correctIndex: 0,
+        rationale: "When SCOTUS grants certiorari, it disproportionately chooses cases where justices believe a lower court erred or where two circuit courts disagree (meaning at least one circuit must be reversed). Consequently, among cases argued on the merits, reversing or vacating the lower ruling is the most frequent disposition (~70%).",
+        distractors: [
+          "SCOTUS rarely grants cert just to affirm a lower court without writing an opinion; if the justices agree with the lower ruling, they usually simply deny certiorari.",
+          "Because nine justices sit on the Court, 4–4 ties occur only rarely when a justice recuses or a seat is vacant.",
+          "Mootness is screened out before oral argument in almost all instances."
+        ]
+      },
+
+      // ===================== AP SYNTHESIS (Q19 - Q25) =====================
+      {
+        id: 19,
+        difficulty: "AP Synthesis",
+        topic: "SG #8: Judicial Review & Marbury v. Madison",
+        guideRef: "Study Guide #8 — Judicial Review",
+        excerptSource: "Alexander Hamilton, Federalist No. 78 (1788) & Marbury v. Madison (1803)",
+        excerpt: "\"The interpretation of the laws is the proper and peculiar province of the courts. A constitution is, in fact, and must be regarded by the judges, as a fundamental law... Therefore no legislative act, contrary to the Constitution, can be valid.\" — Federalist No. 78",
+        hint: "Connect Hamilton's argument in Federalist No. 78 with Chief Justice John Marshall's landmark 1803 ruling.",
+        stem: "How did Chief Justice John Marshall operationalize Alexander Hamilton's argument from Federalist No. 78 in Marbury v. Madison (1803)?",
+        options: [
+          "By ruling that the Supreme Court could force President Jefferson to deliver William Marbury's commission through a writ of mandamus",
+          "By striking down Section 13 of the Judiciary Act of 1789 as unconstitutional, thereby establishing the Supreme Court's power of judicial review over acts of Congress",
+          "By declaring that Article III prohibits federal courts from ever invalidating laws passed by elected representatives",
+          "By expanding the Supreme Court's original jurisdiction to cover all disputes involving federal cabinet appointments"
+        ],
+        correctIndex: 1,
+        rationale: "Although judicial review is not explicitly named in Article III, Hamilton defended it in Federalist No. 78 as essential to enforcing constitutional limits on Congress. In Marbury v. Madison (1803), Chief Justice Marshall established judicial review by holding that Section 13 of the Judiciary Act of 1789 unconstitutionally expanded SCOTUS's Article III original jurisdiction—and therefore was void.",
+        distractors: [
+          "Marshall held that Marbury was entitled to his commission, but ruled the Court lacked constitutional jurisdiction to issue the writ of mandamus.",
+          "Marbury established the exact opposite—that federal courts must invalidate congressional statutes that conflict with the supreme Constitution.",
+          "Marshall ruled that Congress cannot expand SCOTUS's Article III original jurisdiction by ordinary statute."
+        ]
+      },
+      {
+        id: 20,
+        difficulty: "AP Synthesis",
+        topic: "SG #4: Presidential Judicial Appointments",
+        guideRef: "Study Guide #4 — Who is a POTUS most likely to appoint as a federal judge?",
+        excerptSource: "White House Counsel & Senate Confirmation Strategy",
+        excerpt: "\"Because Article III judges serve lifetime terms and cannot be removed over unpopular rulings, modern presidents treat judicial nominations as their most enduring policy legacy—vetting candidates rigorously through the Department of Justice and the White House Counsel's Office.\"",
+        hint: "Think about what a president wants in a nominee who will shape constitutional law for 25–30 years after the president leaves office.",
+        stem: "When nominating a candidate to a federal appellate court or the U.S. Supreme Court, a president is most likely to select an individual who:",
+        options: [
+          "Belongs to the opposition political party in order to guarantee unanimous Senate confirmation",
+          "Shares the president's political party and judicial philosophy while possessing strong legal credentials capable of surviving Senate confirmation",
+          "Has never previously served as a judge, lawyer, or legal scholar so as to remain completely neutral",
+          "Agrees in writing to resign whenever a newly elected president takes office"
+        ],
+        correctIndex: 1,
+        rationale: "Presidents overwhelmingly appoint judges from their own political party who share their ideological and judicial philosophy (e.g., originalism vs. living constitutionalism), while balancing Senate confirmability (including senatorial courtesy for district judges), ABA ratings, and demographic representation.",
+        distractors: [
+          "Presidents very rarely nominate members of the opposing party to Article III courts because judicial appointments are a primary vehicle for long-term ideological influence.",
+          "Nominees almost always have extensive legal backgrounds as lower-court judges, litigators, prosecutors, or law professors.",
+          "Article III guarantees life tenure during good behavior precisely so judges cannot be forced out by subsequent presidents."
+        ]
+      },
+      {
+        id: 21,
+        difficulty: "AP Synthesis",
+        topic: "SG #2: Executive Checks on the Judiciary",
+        guideRef: "Study Guide #2 — What are Executive and Legislative checks on the Judicial Branch?",
+        excerptSource: "President Andrew Jackson (attributed) & Article II, Section 2",
+        excerpt: "\"John Marshall has made his decision; now let him enforce it!\" — Reaction to Worcester v. Georgia (1832)",
+        hint: "Remember Hamilton's observation in Federalist No. 78: the judiciary has 'neither FORCE nor WILL, but merely judgment.' What tools does the president hold?",
+        stem: "Which combination accurately identifies constitutional checks the Executive Branch holds over the Judicial Branch?",
+        options: [
+          "Nominating federal judges, granting pardons or reprieves, and controlling executive enforcement of court rulings",
+          "Impeaching federal judges, cutting judicial salaries, and altering the Supreme Court's appellate jurisdiction",
+          "Ratifying constitutional amendments and vetoing Supreme Court majority opinions",
+          "Confirming Supreme Court nominees and creating lower federal district courts"
+        ],
+        correctIndex: 0,
+        rationale: "Under Article II, the president checks the judiciary by (1) nominating all federal judges (shaping the ideological makeup of the bench), (2) granting pardons and reprieves for federal offenses (nullifying judicial sentences), and (3) controlling the executive agencies/marshals needed to enforce judicial orders.",
+        distractors: [
+          "Impeachment and altering appellate jurisdiction are legislative (congressional) powers, and judicial salaries cannot be cut by either branch.",
+          "Presidents have no role in ratifying constitutional amendments and cannot veto court opinions.",
+          "Confirming nominees (Senate) and creating lower courts (Congress) are legislative checks, not executive checks."
+        ]
+      },
+      {
+        id: 22,
+        difficulty: "AP Synthesis",
+        topic: "SG #2: Legislative Checks on the Judiciary",
+        guideRef: "Study Guide #2 — What are Executive and Legislative checks on the Judicial Branch?",
+        excerptSource: "U.S. Constitution, Articles I, II, III, and V",
+        excerpt: "\"When the Supreme Court invalidates a federal statute on constitutional grounds or interprets a statute in a way lawmakers oppose, Congress possesses multiple structural and constitutional mechanisms to check the Court.\"",
+        hint: "List the powers Congress holds: Senate confirmation, impeachment, changing the number of justices, jurisdiction stripping, rewriting statutes, and proposing constitutional amendments.",
+        stem: "Following a Supreme Court decision striking down a federal voting law on constitutional grounds, which action represents a valid constitutional check available to Congress?",
+        options: [
+          "Passing a resolution reducing the salaries of the justices who joined the majority opinion",
+          "Proposing a constitutional amendment (with a two-thirds vote in both chambers) to overturn the Court's constitutional interpretation",
+          "Ordering the U.S. Marshals Service to arrest the Chief Justice for judicial overreach",
+          "Issuing a legislative veto that immediately reinstates the struck-down statute without altering the Constitution"
+        ],
+        correctIndex: 1,
+        rationale: "When SCOTUS strikes down a law on constitutional (rather than statutory) grounds, Congress cannot overturn it with an ordinary bill, but Congress can propose a constitutional amendment (e.g., the 14th, 16th, and 26th Amendments all overturned SCOTUS rulings). Other legislative checks include Senate confirmation, impeachment/removal, altering the number of justices, modifying appellate jurisdiction, and creating/abolishing lower courts.",
+        distractors: [
+          "Article III's Compensation Clause strictly forbids reducing federal judges' salaries while in office.",
+          "Congress cannot arrest judges over legal rulings; removal requires formal House impeachment and a two-thirds Senate conviction for 'Treason, Bribery, or other high Crimes and Misdemeanors.'",
+          "An ordinary legislative veto cannot override a constitutional ruling by the Supreme Court."
+        ]
+      },
+      {
+        id: 23,
+        difficulty: "AP Synthesis",
+        topic: "SG #2 & #5: Jurisdiction Stripping & Court Size",
+        guideRef: "Study Guide #2 & #5 — Legislative Checks & Article III Exceptions Clause",
+        excerptSource: "U.S. Constitution, Article III, Section 2 & Ex parte McCardle (1869)",
+        excerpt: "\"In all the other Cases before mentioned, the supreme Court shall have appellate Jurisdiction, both as to Law and Fact, with such Exceptions, and under such Regulations as the Congress shall make.\"",
+        hint: "Notice the 'Exceptions and Regulations' clause of Article III, Section 2, plus Congress's statutory power over the size of the Court.",
+        stem: "Which of the following is a structural power Congress exercises over the federal judiciary under Article III?",
+        options: [
+          "Eliminating the Supreme Court entirely by passing a simple majority statute",
+          "Stripping the Supreme Court's original jurisdiction over disputes between two states",
+          "Changing the number of justices on the Supreme Court or restricting the Court's appellate jurisdiction over specific categories of cases",
+          "Appointing interim federal circuit judges whenever the Senate is in recess"
+        ],
+        correctIndex: 2,
+        rationale: "Because Article III does not fix the number of justices (Congress has changed it from 6 to 7, 9, 10, and back to 9 via the Judiciary Act of 1869) and grants appellate jurisdiction 'with such Exceptions... as the Congress shall make,' Congress can legally alter the size of SCOTUS or strip its appellate jurisdiction.",
+        distractors: [
+          "Article III mandates 'one supreme Court,' so Congress cannot abolish the Supreme Court by statute.",
+          "As Marbury v. Madison confirmed, SCOTUS's original jurisdiction is fixed directly by Article III and cannot be altered by ordinary statute.",
+          "Appointing judges is an executive power vested in the president under Article II, not Congress."
+        ]
+      },
+      {
+        id: 24,
+        difficulty: "AP Synthesis",
+        topic: "SG #6, #12, #19: Stare Decisis & Restraint",
+        guideRef: "Study Guide #6, #12, #19 — Stare Decisis, Restraint vs. Activism, and Precedent",
+        excerptSource: "Planned Parenthood v. Casey (1992), Plurality Opinion",
+        excerpt: "\"Liberty finds no refuge in a jurisprudence of doubt. Yet 19 years after our holding that the Constitution protects a woman's right to terminate her pregnancy in its early stages, that definition of liberty is still questioned... the reservations any of us may have in reaffirming the central holding of Roe are outweighed by the explication of individual liberty we have given combined with the force of stare decisis.\"",
+        hint: "Observe how the justices weigh personal doubts about a prior ruling against the institutional stability of stare decisis.",
+        stem: "How does the excerpt from Planned Parenthood v. Casey illustrate the relationship between stare decisis and judicial restraint?",
+        options: [
+          "It shows that judges practicing restraint will adhere to established precedent to preserve public legitimacy and legal stability, even when they might have decided the original case differently.",
+          "It demonstrates that stare decisis requires the Supreme Court to overturn every precedent that is more than ten years old.",
+          "It proves that public opinion polls automatically override constitutional precedent under Article III.",
+          "It illustrates strict constructionism by rejecting all unenumerated privacy rights."
+        ],
+        correctIndex: 0,
+        rationale: "The Casey plurality explicitly links stare decisis to institutional legitimacy and judicial restraint: even justices who doubted the original reasoning of Roe v. Wade voted to reaffirm its central holding because repeatedly overturning major precedents under political pressure would damage the Court's credibility and destabilize the rule of law.",
+        distractors: [
+          "Stare decisis favors preserving precedent, not automatically overturning older decisions.",
+          "Public opinion polls have no formal legal authority over Article III courts.",
+          "Reaffirming an unenumerated liberty interest under the Fourteenth Amendment is the opposite of strict constructionism."
+        ]
+      },
+      {
+        id: 25,
+        difficulty: "AP Synthesis",
+        topic: "SG #1, #3, #8, #13, #15: Full SCOTUS Process",
+        guideRef: "Study Guide #1, #3, #8, #13, #15 — End-to-End Judicial Process Synthesis",
+        excerptSource: "Simulated Federal Litigation Timeline",
+        excerpt: "\"1. A journalist is fined under a new federal anti-leak statute and sues in U.S. District Court. 2. After losing at trial and in the U.S. Court of Appeals, she files a petition for a writ of certiorari. 3. Five interest groups submit briefs supporting her First Amendment claim. 4. Four justices vote to hear the case, and six eventually sign the controlling ruling invalidating the statute.\"",
+        hint: "Trace each stage in the timeline: standing -> district/appeals -> amicus briefs -> Rule of Four -> judicial review & majority opinion.",
+        stem: "Which sequence of AP Government concepts accurately describes Steps 2, 3, and 4 of the litigation timeline above?",
+        options: [
+          "Original jurisdiction → Dissenting opinions → Executive veto",
+          "Appellate petition → Amicus curiae briefs → Rule of Four and a majority opinion exercising judicial review",
+          "Stare decisis → Senatorial courtesy → Advisory opinion",
+          "Political question doctrine → Concurring opinion → Legislative impeachment"
+        ],
+        correctIndex: 1,
+        rationale: "In Step 2, the journalist invokes SCOTUS's appellate jurisdiction via a cert petition; in Step 3, third-party interest groups submit amicus curiae ('friend of the court') briefs; and in Step 4, four justices grant review under the Rule of Four, culminating in a 6-justice majority opinion exercising judicial review to strike down the unconstitutional federal statute.",
+        distractors: [
+          "Step 2 is appellate (not original) jurisdiction, 6 justices form a majority (not a dissent), and courts exercise judicial review (not an executive veto).",
+          "Senatorial courtesy applies to district court confirmations, and federal courts cannot issue advisory opinions.",
+          "The Court accepted and decided the case (rejecting the political question doctrine), and invalidating a statute is judicial review rather than impeachment."
+        ]
+      }
+    ];
+
+    /* ==========================================================================
+       STATE MANAGEMENT & PERSISTENCE
+       ========================================================================== */
+    const STORAGE_KEY = "ap_gov_unit2c_navy_orange_v1";
+
+    let state = {
+      currentIndex: 0,
+      difficultyFilter: "ALL",
+      retryMissedOnly: false,
+      streak: 0,
+      answers: {} // { [questionId]: { selectedIndex: number, isCorrect: boolean } }
+    };
+
+    let timerSeconds = 25 * 60; // 25 minutes AP pacing
+    let timerRunning = false;
+    let timerInterval = null;
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === "object") {
+            state = { ...state, ...parsed };
+            if (state.currentIndex < 0 || state.currentIndex >= AP_GOV_UNIT2C_QUESTIONS.length) {
+              state.currentIndex = 0;
+            }
+          }
+        }
+      } catch (e) {
+        console.warn("Unable to load saved state:", e);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        console.warn("Unable to save state:", e);
+      }
+    }
+
+    /* ==========================================================================
+       DOM REFERENCES
+       ========================================================================== */
+    const els = {
+      timerBtn: document.getElementById("timerBtn"),
+      retryMissedBtn: document.getElementById("retryMissedBtn"),
+      missedCountBadge: document.getElementById("missedCountBadge"),
+      resetAllBtn: document.getElementById("resetAllBtn"),
+      toastBanner: document.getElementById("toastBanner"),
+      toastText: document.getElementById("toastText"),
+      toastCloseBtn: document.getElementById("toastCloseBtn"),
+      qCounterBadge: document.getElementById("qCounterBadge"),
+      diffBadge: document.getElementById("diffBadge"),
+      topicBadge: document.getElementById("topicBadge"),
+      prevBtn: document.getElementById("prevBtn"),
+      nextBtn: document.getElementById("nextBtn"),
+      randomBtn: document.getElementById("randomBtn"),
+      questionDropdown: document.getElementById("questionDropdown"),
+      completedStat: document.getElementById("completedStat"),
+      scoreStat: document.getElementById("scoreStat"),
+      streakStat: document.getElementById("streakStat"),
+      difficultyFilter: document.getElementById("difficultyFilter"),
+      progressBarFill: document.getElementById("progressBarFill"),
+      studyGuideRef: document.getElementById("studyGuideRef"),
+      toggleExcerptBtn: document.getElementById("toggleExcerptBtn"),
+      toggleHintBtn: document.getElementById("toggleHintBtn"),
+      excerptBox: document.getElementById("excerptBox"),
+      excerptSourceLabel: document.getElementById("excerptSourceLabel"),
+      excerptText: document.getElementById("excerptText"),
+      hintBox: document.getElementById("hintBox"),
+      hintText: document.getElementById("hintText"),
+      questionStem: document.getElementById("questionStem"),
+      optionsList: document.getElementById("optionsList"),
+      resetQuestionBtn: document.getElementById("resetQuestionBtn"),
+      rationalePanel: document.getElementById("rationalePanel"),
+      verdictBanner: document.getElementById("verdictBanner"),
+      verdictTitle: document.getElementById("verdictTitle"),
+      verdictSub: document.getElementById("verdictSub"),
+      nextAfterGradeBtn: document.getElementById("nextAfterGradeBtn"),
+      correctRationaleText: document.getElementById("correctRationaleText"),
+      distractorList: document.getElementById("distractorList")
+    };
+
+    function showToast(msg) {
+      els.toastText.textContent = msg;
+      els.toastBanner.classList.add("visible");
+    }
+
+    function hideToast() {
+      els.toastBanner.classList.remove("visible");
+    }
+
+    /* ==========================================================================
+       FILTERED POOL & NAVIGATION HELPERS
+       ========================================================================== */
+    function getMissedIndices() {
+      const list = [];
+      AP_GOV_UNIT2C_QUESTIONS.forEach((q, idx) => {
+        const ans = state.answers[q.id];
+        if (ans && ans.isCorrect === false) {
+          list.push(idx);
+        }
+      });
+      return list;
+    }
+
+    function getActivePoolIndices() {
+      if (state.retryMissedOnly) {
+        const missed = getMissedIndices();
+        if (missed.length > 0) return missed;
+      }
+      const pool = [];
+      AP_GOV_UNIT2C_QUESTIONS.forEach((q, idx) => {
+        if (state.difficultyFilter === "ALL" || q.difficulty === state.difficultyFilter) {
+          pool.push(idx);
+        }
+      });
+      return pool.length > 0 ? pool : AP_GOV_UNIT2C_QUESTIONS.map((_, i) => i);
+    }
+
+    function jumpToIndex(idx) {
+      const total = AP_GOV_UNIT2C_QUESTIONS.length;
+      state.currentIndex = ((idx % total) + total) % total;
+      saveState();
+      renderWorkspace();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function goNext() {
+      const pool = getActivePoolIndices();
+      const pos = pool.indexOf(state.currentIndex);
+      if (pos >= 0) {
+        jumpToIndex(pool[(pos + 1) % pool.length]);
+      } else {
+        jumpToIndex(pool[0]);
+      }
+    }
+
+    function goPrev() {
+      const pool = getActivePoolIndices();
+      const pos = pool.indexOf(state.currentIndex);
+      if (pos >= 0) {
+        jumpToIndex(pool[(pos - 1 + pool.length) % pool.length]);
+      } else {
+        jumpToIndex(pool[0]);
+      }
+    }
+
+    function goRandom() {
+      const pool = getActivePoolIndices();
+      if (pool.length <= 1) {
+        showToast("Only 1 question is available in the current filter.");
+        return;
+      }
+      let next = state.currentIndex;
+      while (next === state.currentIndex) {
+        next = pool[Math.floor(Math.random() * pool.length)];
+      }
+      jumpToIndex(next);
+    }
+
+    /* ==========================================================================
+       RENDER WORKSPACE & RATIONALE
+       ========================================================================== */
+    function renderRationale(question, selectedIndex) {
+      const isCorrect = selectedIndex === question.correctIndex;
+      els.rationalePanel.classList.add("visible");
+
+      els.verdictBanner.className = `verdict-banner ${isCorrect ? "correct" : "incorrect"}`;
+      const letters = ["A", "B", "C", "D"];
+      if (isCorrect) {
+        els.verdictTitle.textContent = `✓ Correct! (${letters[selectedIndex]})`;
+        els.verdictSub.textContent = `Strong work — you mastered ${question.topic}.`;
+      } else {
+        els.verdictTitle.textContent = `✕ Incorrect — You chose (${letters[selectedIndex]}), Correct Answer is (${letters[question.correctIndex]})`;
+        els.verdictSub.textContent = "Queued in your Retry Missed deck. Review the distractor breakdown below.";
+      }
+
+      els.correctRationaleText.textContent = `(${letters[question.correctIndex]}) ${question.options[question.correctIndex]} — ${question.rationale}`;
+
+      els.distractorList.innerHTML = "";
+      let dPointer = 0;
+      question.options.forEach((optText, idx) => {
+        if (idx === question.correctIndex) return;
+        const div = document.createElement("div");
+        div.className = "distractor-item";
+        const reason = (question.distractors && question.distractors[dPointer])
+          ? question.distractors[dPointer]
+          : "Does not align with Article III or Supreme Court precedent.";
+        dPointer++;
+
+        const strong = document.createElement("strong");
+        strong.textContent = `Why (${letters[idx]}) is wrong: `;
+        const span = document.createElement("span");
+        span.textContent = reason;
+        div.appendChild(strong);
+        div.appendChild(span);
+        els.distractorList.appendChild(div);
+      });
+    }
+
+    function renderWorkspace() {
+      const totalQ = AP_GOV_UNIT2C_QUESTIONS.length;
+      const q = AP_GOV_UNIT2C_QUESTIONS[state.currentIndex];
+      const savedAns = state.answers[q.id];
+
+      // Populate Question Selector Dropdown (1-25)
+      els.questionDropdown.innerHTML = "";
+      AP_GOV_UNIT2C_QUESTIONS.forEach((item, idx) => {
+        const opt = document.createElement("option");
+        opt.value = idx;
+        const ans = state.answers[item.id];
+        const status = ans ? (ans.isCorrect ? "✓" : "✕") : "•";
+        opt.textContent = `Q${idx + 1} [${item.difficulty}] ${item.topic} (${status})`;
+        if (idx === state.currentIndex) opt.selected = true;
+        els.questionDropdown.appendChild(opt);
+      });
+
+      // Badges
+      els.qCounterBadge.textContent = `Question ${state.currentIndex + 1} of ${totalQ}`;
+      els.diffBadge.textContent = q.difficulty;
+      els.diffBadge.className = "diff-badge " + (
+        q.difficulty === "Foundation"
+          ? "diff-foundation"
+          : q.difficulty === "Application"
+            ? "diff-application"
+            : "diff-synthesis"
+      );
+      els.topicBadge.textContent = q.topic;
+      els.studyGuideRef.textContent = q.guideRef;
+
+      // Scoreboard Telemetry (Answered, Score %, Streak)
+      let correctCount = 0;
+      let answeredCount = 0;
+      AP_GOV_UNIT2C_QUESTIONS.forEach((item) => {
+        const a = state.answers[item.id];
+        if (a) {
+          answeredCount++;
+          if (a.isCorrect) correctCount++;
+        }
+      });
+      const pct = answeredCount > 0 ? Math.round((correctCount / answeredCount) * 100) : 0;
+      els.completedStat.innerHTML = `Answered: <span class="stat-highlight">${answeredCount} / ${totalQ}</span>`;
+      els.scoreStat.innerHTML = `Score: <span class="stat-highlight">${pct}%</span> (${correctCount}/${answeredCount})`;
+      els.streakStat.innerHTML = `Streak: <span class="stat-highlight">${state.streak} 🔥</span>`;
+      els.progressBarFill.style.width = `${Math.round((answeredCount / totalQ) * 100)}%`;
+
+      // Missed count & Retry toggle
+      const missedList = getMissedIndices();
+      els.missedCountBadge.textContent = missedList.length;
+      if (state.retryMissedOnly) {
+        els.retryMissedBtn.classList.add("active-orange");
+      } else {
+        els.retryMissedBtn.classList.remove("active-orange");
+      }
+
+      els.difficultyFilter.value = state.difficultyFilter;
+
+      // Excerpt & Hint (collapsed by default on each question)
+      els.excerptSourceLabel.textContent = q.excerptSource;
+      els.excerptText.textContent = q.excerpt;
+      els.hintText.textContent = q.hint;
+
+      els.excerptBox.classList.remove("open");
+      els.toggleExcerptBtn.textContent = "📜 Show Constitutional / Case Law Excerpt";
+      els.hintBox.classList.remove("open");
+      els.toggleHintBtn.textContent = "💡 Show Study Hint";
+
+      // Question Stem
+      els.questionStem.textContent = q.stem;
+
+      // Render 4 Answer Options
+      const letters = ["A", "B", "C", "D"];
+      els.optionsList.innerHTML = "";
+      q.options.forEach((optText, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "option-btn";
+
+        if (savedAns) {
+          btn.disabled = true;
+          if (idx === q.correctIndex) {
+            btn.classList.add("opt-correct");
+          } else if (idx === savedAns.selectedIndex) {
+            btn.classList.add("opt-wrong");
+          } else {
+            btn.classList.add("opt-dimmed");
+          }
+        }
+
+        const badge = document.createElement("span");
+        badge.className = "option-letter";
+        badge.textContent = letters[idx];
+
+        const textSpan = document.createElement("span");
+        textSpan.textContent = optText;
+
+        btn.appendChild(badge);
+        btn.appendChild(textSpan);
+
+        btn.addEventListener("click", () => handleSelectOption(idx));
+        els.optionsList.appendChild(btn);
+      });
+
+      if (savedAns) {
+        els.resetQuestionBtn.style.display = "inline-flex";
+        renderRationale(q, savedAns.selectedIndex);
+      } else {
+        els.resetQuestionBtn.style.display = "none";
+        els.rationalePanel.classList.remove("visible");
+      }
+    }
+
+    function handleSelectOption(selectedIndex) {
+      const q = AP_GOV_UNIT2C_QUESTIONS[state.currentIndex];
+      if (state.answers[q.id]) return;
+
+      const isCorrect = selectedIndex === q.correctIndex;
+      state.answers[q.id] = { selectedIndex, isCorrect };
+      state.streak = isCorrect ? state.streak + 1 : 0;
+      saveState();
+      renderWorkspace();
+    }
+
+    /* ==========================================================================
+       EVENT LISTENERS & KEYBOARD SHORTCUTS
+       ========================================================================== */
+    els.prevBtn.addEventListener("click", goPrev);
+    els.nextBtn.addEventListener("click", goNext);
+    els.nextAfterGradeBtn.addEventListener("click", goNext);
+    els.randomBtn.addEventListener("click", goRandom);
+
+    els.questionDropdown.addEventListener("change", (e) => {
+      jumpToIndex(parseInt(e.target.value, 10));
+    });
+
+    els.difficultyFilter.addEventListener("change", (e) => {
+      state.difficultyFilter = e.target.value;
+      state.retryMissedOnly = false;
+      saveState();
+      const pool = getActivePoolIndices();
+      if (!pool.includes(state.currentIndex)) {
+        jumpToIndex(pool[0]);
+      } else {
+        renderWorkspace();
+      }
+    });
+
+    els.toggleExcerptBtn.addEventListener("click", () => {
+      const open = els.excerptBox.classList.toggle("open");
+      els.toggleExcerptBtn.textContent = open
+        ? "📜 Hide Constitutional / Case Law Excerpt"
+        : "📜 Show Constitutional / Case Law Excerpt";
+    });
+
+    els.toggleHintBtn.addEventListener("click", () => {
+      const open = els.hintBox.classList.toggle("open");
+      els.toggleHintBtn.textContent = open
+        ? "💡 Hide Study Hint"
+        : "💡 Show Study Hint";
+    });
+
+    els.resetQuestionBtn.addEventListener("click", () => {
+      const q = AP_GOV_UNIT2C_QUESTIONS[state.currentIndex];
+      delete state.answers[q.id];
+      saveState();
+      renderWorkspace();
+    });
+
+    els.resetAllBtn.addEventListener("click", () => {
+      state.answers = {};
+      state.streak = 0;
+      state.retryMissedOnly = false;
+      state.difficultyFilter = "ALL";
+      state.currentIndex = 0;
+      saveState();
+      renderWorkspace();
+      showToast("All 25 questions reset. Ready for a fresh practice run!");
+    });
+
+    // Retry Missed Mode
+    els.retryMissedBtn.addEventListener("click", () => {
+      const missed = getMissedIndices();
+      if (!state.retryMissedOnly && missed.length === 0) {
+        showToast("No missed questions yet! Any question you miss will automatically queue here.");
+        return;
+      }
+      state.retryMissedOnly = !state.retryMissedOnly;
+      saveState();
+      if (state.retryMissedOnly) {
+        showToast(`Retry Missed Mode ON: Drilling ${missed.length} missed question(s).`);
+        if (!missed.includes(state.currentIndex)) {
+          jumpToIndex(missed[0]);
+          return;
+        }
+      } else {
+        showToast("Returned to the full 25-question deck.");
+      }
+      renderWorkspace();
+    });
+
+    // 25-Minute AP Timer
+    function formatClock(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    els.timerBtn.addEventListener("click", () => {
+      if (timerRunning) {
+        clearInterval(timerInterval);
+        timerRunning = false;
+        els.timerBtn.classList.remove("active-orange");
+        els.timerBtn.textContent = `⏸ ${formatClock(timerSeconds)} (Paused)`;
+      } else {
+        if (timerSeconds <= 0) timerSeconds = 25 * 60;
+        timerRunning = true;
+        els.timerBtn.classList.add("active-orange");
+        els.timerBtn.textContent = `⏱ ${formatClock(timerSeconds)} AP Timer`;
+        timerInterval = setInterval(() => {
+          timerSeconds--;
+          els.timerBtn.textContent = `⏱ ${formatClock(timerSeconds)} AP Timer`;
+          if (timerSeconds <= 0) {
+            clearInterval(timerInterval);
+            timerRunning = false;
+            els.timerBtn.classList.remove("active-orange");
+            els.timerBtn.textContent = "⏰ 00:00 Time Up!";
+            showToast("25-Minute AP Pacing Timer finished! Review your score and retry any missed questions.");
+          }
+        }, 1000);
+      }
+    });
+
+    // Keyboard Shortcuts (A-D or 1-4 to answer; Enter for next; Arrows to navigate)
+    document.addEventListener("keydown", (e) => {
+      if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)) return;
+
+      const key = e.key.toLowerCase();
+      if (key === "a" || key === "1") handleSelectOption(0);
+      else if (key === "b" || key === "2") handleSelectOption(1);
+      else if (key === "c" || key === "3") handleSelectOption(2);
+      else if (key === "d" || key === "4") handleSelectOption(3);
+      else if (key === "enter") {
+        const q = AP_GOV_UNIT2C_QUESTIONS[state.currentIndex];
+        if (state.answers[q.id]) {
+          e.preventDefault();
+          goNext();
+        }
+      } else if (key === "arrowright") {
+        goNext();
+      } else if (key === "arrowleft") {
+        goPrev();
+      }
+    });
+
+    els.toastCloseBtn.addEventListener("click", hideToast);
+
+    // Initialize immediately on load
+    window.addEventListener("DOMContentLoaded", () => {
+      loadState();
+      renderWorkspace();
+    });
+  </script>
+</body>
+</html>
